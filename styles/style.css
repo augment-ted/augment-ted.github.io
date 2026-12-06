@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  color: #312a26;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: #312a26;
+}
+
+ul {
+  list-style-type: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+.container {
+  width: 85%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.space {
+  margin-top: 60px;
+}
+
+.clear {
+  clear: both;
+}
+
+.center {
+  text-align: center;
+}
+
+.header {
+  padding: 18px 0;
+}
+
+.logo {
+  float: left;
+  font-family: 'Oswald', sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #96746b;
+}
+
+.nav-links {
+  float: right;
+  padding-top: 8px;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 18px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.shade {
+  height: 100%;
+  background-color: rgba(0, 0, 0, .3);
+}
+
+.hero {
+  height: 600px;
+  background-color: #19100F;
+  background-image: url('../images/banner-bg.jpg');
+  background-size: cover;
+  background-position: center center;
+}
+
+.hero .shade {
+  padding-top: 190px;
+  background-color: rgba(0, 0, 0, .2);
+}
+
+.hero h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #96746b;
+  text-shadow: 2px 2px 4px #312a26;
+}
+
+.hero p {
+  color: #fff;
+  margin-top: 8px;
+  margin-bottom: 14px;
+  font-size: 10px;
+}
+
+.dark-btn {
+  display: inline-block;
+  padding: 12px 18px;
+  background-color: #312a26;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.box {
+  width: 49%;
+  height: 270px;
+  margin-bottom: 28px;
+  background-size: cover;
+  background-position: center center;
+}
+
+.box-left {
+  float: left;
+}
+
+.box-right {
+  float: right;
+}
+
+.box .shade {
+  padding-top: 80px;
+  padding-left: 30px;
+}
+
+.box h3 {
+  width: 60%;
+  font-family: 'Oswald', sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 2px 2px 4px #312a26;
+}
+
+.box a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: underline;
+  color: #fff;
+}
+
+.seasonal  { background-image: url('../images/ads-img1.jpg'); }
+.bundle    { background-image: url('../images/ads-img2.jpg'); }
+.varieties { background-image: url('../images/ads-img3.jpg'); }
+.barista   { background-image: url('../images/ads-img4.jpg'); }
+.best      { background-image: url('../images/ads-img5.jpg'); }
+.more      { background-image: url('../images/ads-img6.jpg'); }
+
+
+.small-title {
+  text-align: center;
+  font-style: italic;
+  font-size: 12px;
+  color: #c7a17a;
+}
+
+.title {
+  text-align: center;
+  font-family: 'Oswald', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.title span {
+  display: inline-block;
+  padding: 0 25px 6px 25px;
+  border-bottom: 2px solid #c7a17a;
+}
+
+.product {
+  float: left;
+  width: 25%;
+  padding: 0 3px 3px 3px;
+}
+
+.product img {
+  margin-bottom: 10px;
+}
+
+.product h4 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.stars {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.price {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.banner {
+  height: 290px;
+  background-image: url('../images/discount-img.jpg');
+  background-size: cover;
+  background-position: center center;
+  text-align: center;
+  color: #fff;
+}
+
+.banner .shade {
+  padding-top: 105px;
+}
+
+.banner-text {
+  font-style: italic;
+  font-size: 12px;
+}
+
+.banner h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.gray-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: rgba(120, 120, 120, .8);
+  color: #fff;
+  font-size: 12px;
+}
+
+.form-left {
+  float: left;
+  width: 49%;
+  padding: 25px 30px 35px 30px;
+  background-color: #f2f2f2;
+}
+
+.form-right {
+  float: right;
+  width: 49%;
+  padding: 25px 30px 35px 30px;
+  background-color: #f2f2f2;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.long {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  padding: 10px;
+  border: none;
+  background-color: #fff;
+  font-family: 'Raleway', sans-serif;
+  font-size: 11px;
+}
+
+form h5,
+form h6 {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+.cards {
+  display: block;
+  width: 90px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.send {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 11px;
+  border: none;
+  background-color: #c7a17a;
+  color: #312a26;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.footer {
+  margin-top: 50px;
+  background-color: #19100F;
+  background-image: url('../images/footer-img.jpg');
+  background-size: cover;
+  background-position: center center;
+  color: #fff;
+}
+
+.footer .shade {
+  padding: 35px 0 30px 0;
+  background-color: rgba(25, 16, 15, .8);
+}
+
+.column {
+  float: left;
+  width: 25%;
+  padding-right: 15px;
+  font-size: 11px;
+}
+
+.column h5 {
+  margin-bottom: 10px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.column .gap {
+  margin-top: 20px;
+}
+
+.column p {
+  margin-bottom: 6px;
+}
+
+.tan {
+  color: #c7a17a;
+}
+
+.column table {
+  margin-left: 12px;
+  border-collapse: collapse;
+}
+
+.column th {
+  text-align: left;
+  padding: 1px 12px 1px 0;
+}
+
+.column td {
+  padding: 1px 12px 1px 0;
+}
+
+.search-box {
+  width: 90px;
+  height: 28px;
+  border: none;
+}
+
+.search-btn {
+  height: 28px;
+  padding: 0 12px 0 12px;
+  border: none;
+  background-color: #c7a17a;
+  color: #312a26;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.icon {
+  display: inline-block;
+  width: 21px;
+  margin-left: 1px;
+  margin-right: 1px;
+}
+
+.bottom-bar {
+  padding-top: 10px;
+  padding-bottom: 5px;
+  background-color: #19100F;
+  color: #fff;
+  font-size: 11px;
+}
+
+.bottom-left {
+  float: left;
+  width: 33%;
+}
+
+.bottom-mid {
+  float: left;
+  width: 34%;
+  text-align: center;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.bottom-right {
+  float: left;
+  width: 33%;
+  text-align: right;
+}
